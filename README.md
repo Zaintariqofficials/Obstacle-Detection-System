@@ -29,6 +29,10 @@ The car starts automatically. Test under supervision with space behind it. Rever
 
 ## Team
 
-Zohaib Abbas, Zain Tariq and Huma Sarfraz
+| Name | Roll Number |
+| --- | --- |
+| Zohaib Abbas | 2024-CS-050 |
+| Zain Tariq | 2024-CS-036 |
+| Huma Sarfraz | 2024-CS-080 |
 
 **Supervisor** Rana Marwat
